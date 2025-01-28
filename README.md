@@ -54,6 +54,10 @@ A modern e-commerce application built with Angular for selling bikes and accesso
 - Reactive state management using RxJS
 
 ## Getting Started
+0. Make sure you are inside the project's folder ( /eshop )
+```bash
+cd eshop
+```
 
 1. Install dependencies:
 ```bash
