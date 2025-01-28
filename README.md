@@ -1,27 +1,110 @@
-# Eshop
+# Bike Shop E-commerce Application
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.2.4.
+A modern e-commerce application built with Angular for selling bikes and accessories.
 
-## Development server
+## Features
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+### Product Catalog
+- Display of bikes and accessories with filtering options
+- Category-based filtering for bikes
+- Price range filtering for all products
+- Toggle view between bikes and accessories
 
-## Code scaffolding
+### Shopping Cart
+- Add bikes and accessories to cart
+- Remove items from cart
+- Persistent cart data across page refreshes using localStorage
+- Real-time cart updates with notifications
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+### Notification System
+- Toast notifications for cart actions
+- Success notifications when adding/removing items
+- Animated notifications with auto-dismiss
+- Positioned in the top-right corner
 
-## Build
+### Layout & Navigation
+- Responsive header with navigation links
+- Footer with contact information
+- Clean, modern UI design
+- Proper spacing and layout structure
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+## Technical Details
 
-## Running unit tests
+### Components
+- `AppComponent`: Main application shell
+- `HeaderComponent`: Navigation and cart summary
+- `CatalogComponent`: Product listing and filtering
+- `CartComponent`: Shopping cart management
+- `NotificationComponent`: Toast notifications
+- `FooterComponent`: Site footer
+- `ContactComponent`: Contact information
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+### Services
+- `ProductService`: Handles product data fetching
+- `CartService`: Manages cart operations and persistence
+- `NotificationService`: Manages toast notifications
 
-## Running end-to-end tests
+### Models
+- `Bike`: Bike product model
+- `Accessory`: Accessory product model
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+### Data Storage
+- Products loaded from JSON files
+- Cart data persisted in localStorage
+- Reactive state management using RxJS
 
-## Further help
+## Getting Started
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+1. Install dependencies:
+```bash
+npm install
+```
+
+2. Run the development server:
+```bash
+ng serve
+```
+
+3. Open your browser and navigate to `http://localhost:4200`
+
+## Project Structure
+
+```
+src/
+├── app/
+│   ├── components/
+│   │   ├── cart/
+│   │   ├── catalog/
+│   │   ├── contact/
+│   │   ├── footer/
+│   │   ├── header/
+│   │   └── notification/
+│   ├── models/
+│   │   ├── bike.ts
+│   │   └── accessory.ts
+│   ├── services/
+│   │   ├── cart.service.ts
+│   │   ├── notification.service.ts
+│   │   └── product.service.ts
+│   └── app.component.ts
+└── public/
+    ├── bikes.json
+    └── accessories.json
+```
+
+## Styling
+
+- Global styles in `styles.css`
+- Component-specific styles in respective `.css` files
+- Flexbox layout system
+- Responsive design principles
+- Consistent color scheme and typography
+
+## Future Enhancements
+
+- User authentication
+- Checkout process
+- Order history
+- Product reviews
+- Advanced filtering options
+- Wishlist functionality
