@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Mountain Explorer",
+    "category": "mountain bike",
+    "description": "Perfect for off-road adventures and trail riding",
+    "price": 899.99
+  },
+  {
+    "name": "Road Master",
+    "category": "road bike",
+    "description": "High-performance road bike for speed enthusiasts",
+    "price": 1299.99
+  },
+  {
+    "name": "City Cruiser",
+    "category": "city bike",
+    "description": "Comfortable bike for urban commuting",
+    "price": 599.99
+  },
+  {
+    "name": "BMX Freestyle",
+    "category": "bmx",
+    "description": "Designed for tricks and street riding",
+    "price": 449.99
+  }
+]

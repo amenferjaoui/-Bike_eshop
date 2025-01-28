@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Bike Helmet",
+    "description": "Safety certified helmet with adjustable fit",
+    "price": 49.99
+  },
+  {
+    "name": "LED Light Set",
+    "description": "Front and rear lights for night riding",
+    "price": 29.99
+  },
+  {
+    "name": "Water Bottle Cage",
+    "description": "Aluminum bottle holder for easy access",
+    "price": 12.99
+  },
+  {
+    "name": "Bike Lock",
+    "description": "Heavy-duty U-lock for secure parking",
+    "price": 34.99
+  },
+  {
+    "name": "Repair Kit",
+    "description": "Essential tools for basic bike maintenance",
+    "price": 24.99
+  }
+]

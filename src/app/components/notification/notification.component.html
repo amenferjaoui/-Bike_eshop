@@ -1,0 +1,5 @@
+<div class="notification-container" *ngIf="notification$ | async as notification">
+    <div class="notification" [ngClass]="notification.type">
+        <span class="message">{{ notification.message }}</span>
+    </div>
+</div>

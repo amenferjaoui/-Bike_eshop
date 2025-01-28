@@ -1,0 +1,49 @@
+<div class="contact-container">
+    <h2>Contact Us</h2>
+    <form (ngSubmit)="submitForm()" #contactForm="ngForm">
+        <div class="form-group">
+            <label for="name">Name:</label>
+            <input 
+                type="text" 
+                id="name" 
+                name="name" 
+                [(ngModel)]="formData.name" 
+                required
+                #name="ngModel">
+            <div *ngIf="name.invalid && (name.dirty || name.touched)" class="error-message">
+                Name is required
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email:</label>
+            <input 
+                type="email" 
+                id="email" 
+                name="email" 
+                [(ngModel)]="formData.email" 
+                required 
+                email
+                #email="ngModel">
+            <div *ngIf="email.invalid && (email.dirty || email.touched)" class="error-message">
+                Please enter a valid email address
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="message">Message:</label>
+            <textarea 
+                id="message" 
+                name="message" 
+                [(ngModel)]="formData.message" 
+                required
+                rows="5"
+                #message="ngModel"></textarea>
+            <div *ngIf="message.invalid && (message.dirty || message.touched)" class="error-message">
+                Message is required
+            </div>
+        </div>
+
+        <button type="submit" [disabled]="contactForm.invalid">Submit</button>
+    </form>
+</div>

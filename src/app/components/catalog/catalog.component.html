@@ -1,0 +1,59 @@
+<div class="catalog-container">
+    <div class="filters">
+        <h2>Filters</h2>
+        <div class="filter-group">
+            <label>
+                Show Only Accessories:
+                <input type="checkbox" [(ngModel)]="showOnlyAccessories">
+            </label>
+        </div>
+        
+        <div class="filter-group" *ngIf="!showOnlyAccessories">
+            <label>Category:</label>
+            <select [(ngModel)]="selectedCategory">
+                <option value="">All Categories</option>
+                <option value="mountain bike">Mountain Bike</option>
+                <option value="road bike">Road Bike</option>
+                <option value="city bike">City Bike</option>
+                <option value="bmx">BMX</option>
+            </select>
+        </div>
+
+        <div class="filter-group">
+            <label>Price Range:</label>
+            <div class="price-inputs">
+                <input type="number" [(ngModel)]="minPrice" placeholder="Min Price">
+                <input type="number" [(ngModel)]="maxPrice" placeholder="Max Price">
+            </div>
+        </div>
+    </div>
+
+    <div class="products">
+        <ng-container *ngIf="!showOnlyAccessories">
+            <div class="section">
+                <h2>Bikes</h2>
+                <div class="product-grid">
+                    <div class="product-card" *ngFor="let bike of getFilteredBikes()">
+                        <h3>{{ bike.name }}</h3>
+                        <p class="category">{{ bike.category }}</p>
+                        <p class="description">{{ bike.description }}</p>
+                        <p class="price">${{ bike.price }}</p>
+                        <button (click)="addToCart(bike, 'bike')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </ng-container>
+
+        <div class="section">
+            <h2>Accessories</h2>
+            <div class="product-grid">
+                <div class="product-card" *ngFor="let accessory of getFilteredAccessories()">
+                    <h3>{{ accessory.name }}</h3>
+                    <p class="description">{{ accessory.description }}</p>
+                    <p class="price">${{ accessory.price }}</p>
+                    <button (click)="addToCart(accessory, 'accessory')">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
