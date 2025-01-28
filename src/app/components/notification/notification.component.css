@@ -5,7 +5,6 @@
     transform: translateX(-50%);
     z-index: 1000;
     min-width: 300px;
-    /* Adjust this value based on your header height */
     margin-top: 10px;
   }
 
