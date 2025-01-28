@@ -18,10 +18,9 @@ A modern e-commerce application built with Angular for selling bikes and accesso
 - Real-time cart updates with notifications
 
 ### Notification System
-- Toast notifications for cart actions
+- Display notifications for cart actions
 - Success notifications when adding/removing items
-- Animated notifications with auto-dismiss
-- Positioned in the top-right corner
+- Positioned in the center of the header
 
 ### Layout & Navigation
 - Responsive header with navigation links

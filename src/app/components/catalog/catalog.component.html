@@ -41,7 +41,7 @@
                         <h3>{{ bike.name }}</h3>
                         <p class="category">{{ bike.category }}</p>
                         <p class="description">{{ bike.description }}</p>
-                        <p class="price">${{ bike.price }}</p>
+                        <p class="price">€{{ bike.price }}</p>
                         <button (click)="addToCart(bike, 'bike')">Add to Cart</button>
                     </div>
                 </div>
@@ -54,7 +54,7 @@
                 <div class="product-card" *ngFor="let accessory of getFilteredAccessories()">
                     <h3>{{ accessory.name }}</h3>
                     <p class="description">{{ accessory.description }}</p>
-                    <p class="price">${{ accessory.price }}</p>
+                    <p class="price">€{{ accessory.price }}</p>
                     <button (click)="addToCart(accessory, 'accessory')">Add to Cart</button>
                 </div>
             </div>

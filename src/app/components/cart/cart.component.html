@@ -12,7 +12,7 @@
                     <h3>{{ item.item.name }}</h3>
                     <p class="type">{{ item.type === 'bike' ? 'Bike' : 'Accessory' }}</p>
                     <p class="description">{{ item.item.description }}</p>
-                    <p class="price">${{ item.item.price }}</p>
+                    <p class="price">€{{ item.item.price }}</p>
                 </div>
                 <button class="remove-btn" (click)="removeItem(i)">Remove</button>
             </div>
@@ -21,7 +21,7 @@
         <div class="cart-summary">
             <div class="total">
                 <span>Total:</span>
-                <span>${{ total.toFixed(2) }}</span>
+                <span>€{{ total.toFixed(2) }}</span>
             </div>
         </div>
     </div>
