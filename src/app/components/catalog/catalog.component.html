@@ -2,6 +2,10 @@
     <div class="filters">
         <h2>Filters</h2>
         <div class="filter-group">
+            <label>Search:</label>
+            <input type="text" [(ngModel)]="searchQuery" placeholder="Search products..." class="search-input">
+        </div>
+        <div class="filter-group">
             <label>
                 Show Only Accessories:
                 <input type="checkbox" [(ngModel)]="showOnlyAccessories">

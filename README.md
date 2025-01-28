@@ -6,6 +6,7 @@ A modern e-commerce application built with Angular for selling bikes and accesso
 
 ### Product Catalog
 - Display of bikes and accessories with filtering options
+- Search functionality across all products (searches through names and descriptions)
 - Category-based filtering for bikes
 - Price range filtering for all products
 - Toggle view between bikes and accessories

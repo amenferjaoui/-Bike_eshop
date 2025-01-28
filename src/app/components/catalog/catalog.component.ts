@@ -20,6 +20,7 @@ export class CatalogComponent implements OnInit {
   minPrice: number = 0;
   maxPrice: number = 10000;
   showOnlyAccessories: boolean = false;
+  searchQuery: string = '';
 
   constructor(
     private productService: ProductService,
@@ -39,14 +40,20 @@ export class CatalogComponent implements OnInit {
     return this.bikes.filter(bike => 
       (!this.selectedCategory || bike.category === this.selectedCategory) &&
       bike.price >= this.minPrice &&
-      bike.price <= this.maxPrice
+      bike.price <= this.maxPrice &&
+      (!this.searchQuery || 
+        bike.name.toLowerCase().includes(this.searchQuery.toLowerCase()) ||
+        bike.description.toLowerCase().includes(this.searchQuery.toLowerCase()))
     );
   }
 
   getFilteredAccessories(): Accessory[] {
     return this.accessories.filter(acc =>
       acc.price >= this.minPrice &&
-      acc.price <= this.maxPrice
+      acc.price <= this.maxPrice &&
+      (!this.searchQuery || 
+        acc.name.toLowerCase().includes(this.searchQuery.toLowerCase()) ||
+        acc.description.toLowerCase().includes(this.searchQuery.toLowerCase()))
     );
   }
 
